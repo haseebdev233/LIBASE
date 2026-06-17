@@ -11,7 +11,7 @@ import gsap from 'gsap';
 
 import SectionHeading from '../components/ui/SectionHeading';
 import ProductCard from '../components/ui/ProductCard';
-import { collections } from '../data/products';
+import sampleProducts, { collections } from '../data/products';
 import styles from './Home.module.css';
 
 const heroSlides = [
@@ -73,6 +73,7 @@ export default function Home() {
         setProducts(data.products || []);
       } catch (err) {
         console.error('Failed to fetch products', err);
+        setProducts(sampleProducts);
       }
     };
     fetchProducts();

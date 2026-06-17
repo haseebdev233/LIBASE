@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import axios from 'axios';
+import sampleProducts, { collections } from '../data/products';
 import ProductCard from '../components/ui/ProductCard';
-import { collections } from '../data/products';
 import styles from './Collections.module.css';
 
 export default function Collections() {
@@ -21,6 +21,7 @@ export default function Collections() {
           setProducts((data.products || []).filter(p => p.collection === id));
         } catch (err) {
           console.error('Failed to fetch collection products', err);
+          setProducts(sampleProducts.filter(p => p.collection === id));
         } finally {
           setLoading(false);
         }

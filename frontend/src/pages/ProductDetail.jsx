@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Star, Heart, ShoppingBag, Minus, Plus, ArrowLeft, Truck, Shield, RotateCcw, MessageSquare } from 'lucide-react';
 import axios from 'axios';
+import sampleProducts, { reviews as sampleReviews } from '../data/products';
 import ProductCard from '../components/ui/ProductCard';
 import useCartStore from '../store/cartStore';
 import useWishlistStore from '../store/wishlistStore';
@@ -47,6 +48,13 @@ export default function ProductDetail() {
         }
       } catch (err) {
         console.error('Failed to fetch product', err);
+        const found = sampleProducts.find(p => p.slug === slug);
+        if (found) {
+          setProduct(found);
+          setRelatedProducts(sampleProducts.filter(p => p._id !== found._id && p.collection === found.collection).slice(0, 4));
+          setSelectedColor(found.colors?.[0]?.name || '');
+          setProductReviews(sampleReviews.filter(r => r.productId === found._id));
+        }
       } finally {
         setLoading(false);
       }
