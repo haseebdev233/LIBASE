@@ -1,0 +1,187 @@
+/* OrderTracking Module */
+
+.container {
+  padding-top: var(--navbar-height, 80px);
+  background: var(--color-cream, #F5F0E8);
+  min-height: 100vh;
+}
+
+.heroHeader {
+  background: var(--color-ivory, #f8f6f2);
+  padding-top: 40px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(10,10,10,0.05);
+}
+
+.heroContent {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.heroTagline {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-gold, #C9A84C);
+  margin-bottom: 8px;
+}
+
+.heroTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  color: var(--color-midnight, #0A0A0A);
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  flex-direction: column;
+}
+
+@media (min-width: 640px) {
+  .form { flex-direction: row; }
+}
+
+.inputWrap {
+  position: relative;
+  flex: 1;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-gray-500, #999);
+}
+
+.input {
+  width: 100%;
+  padding-left: 44px;
+}
+
+.trackingCard {
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.statusBadge {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.progress {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 1;
+  min-width: 72px;
+}
+
+.stepLine {
+  position: absolute;
+  top: 22px;
+  left: -50%;
+  width: 100%;
+  height: 2px;
+  background: rgba(10,10,10,0.05);
+  transform: translateX(50%);
+}
+
+.stepCircle {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-ivory, #f8f6f2);
+  border: 1px solid rgba(10,10,10,0.08);
+  color: var(--color-gray-500, #999);
+  z-index: 10;
+}
+
+.stepComplete {
+  background: var(--color-gold, #C9A84C);
+  color: var(--color-midnight, #0A0A0A);
+  border: none;
+}
+
+.stepCurrent {
+  box-shadow: 0 0 0 8px rgba(201,168,76,0.12);
+}
+
+.stepLabel {
+  margin-top: 8px;
+  font-size: 11px;
+  text-align: center;
+  color: var(--color-gray-600, #999);
+}
+
+.stepLabelComplete {
+  color: var(--color-gold, #C9A84C);
+}
+
+.timeline {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.timelineItem {
+  display: flex;
+  gap: 12px;
+}
+
+.timelineIcon {
+  margin-top: 4px;
+  color: var(--color-gold, #C9A84C);
+  flex-shrink: 0;
+}
+
+.timelineMeta {
+  display: flex;
+  flex-direction: column;
+}
+
+.timelineStatus {
+  text-transform: capitalize;
+  color: var(--color-midnight, #0A0A0A);
+}
+
+.timelineTime {
+  font-size: 12px;
+  color: var(--color-gray-600, #999);
+}

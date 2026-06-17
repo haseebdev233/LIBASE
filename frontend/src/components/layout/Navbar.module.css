@@ -1,0 +1,40 @@
+/* ═══════════════════════════════════════════
+   Navbar Component — Modular Styles
+   ═══════════════════════════════════════════ */
+
+.navWrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+@media (min-width: 640px) {
+  .navWrapper {
+    padding: 0 32px;
+    height: 96px;
+  }
+}
+
+@media (min-width: 768px) {
+  .navWrapper {
+    padding: 0 48px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .navWrapper {
+    padding: 0 80px;
+  }
+}
+
+.textSolid {
+  color: rgba(10, 10, 10, 0.8);
+}
+
+.textTransparent {
+  color: rgba(255, 255, 255, 0.8);
+}

@@ -1,0 +1,609 @@
+/* ═══════════════════════════════════════════
+   Home Page — Modular Styles
+   ═══════════════════════════════════════════ */
+
+/* ═══ HERO SECTION ═══ */
+.heroSection {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.heroSwiperContainer {
+  height: 100%;
+  width: 100%;
+}
+
+.heroSlide {
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.4), var(--color-midnight));
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+}
+
+@media (min-width: 640px) {
+  .heroContent {
+    padding: 24px;
+  }
+}
+
+.heroSubtitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  color: white;
+  max-width: 56rem;
+  margin-top: 0;
+}
+
+@media (min-width: 640px) {
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .heroTitle {
+    font-size: 3.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heroTitle {
+    font-size: 4.5rem;
+  }
+}
+
+.heroTitleAccent {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.heroDescription {
+  margin-top: 32px;
+  font-size: 0.875rem;
+  color: var(--color-gray-300);
+  max-width: 32rem;
+  letter-spacing: 0.02em;
+  line-height: 1.7;
+}
+
+@media (min-width: 768px) {
+  .heroDescription {
+    font-size: 1rem;
+  }
+}
+
+.heroButtons {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .heroButtons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.scrollIndicator {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.scrollLabel {
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gray-500);
+}
+
+.scrollLine {
+  width: 1px;
+  height: 32px;
+  background: linear-gradient(to bottom, transparent, var(--color-gold), transparent);
+}
+
+/* ═══ FEATURED PRODUCTS SECTION ═══ */
+.featuredSection {
+  padding: 64px 20px;
+}
+
+@media (min-width: 640px) {
+  .featuredSection {
+    padding: 80px 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .featuredSection {
+    padding: 100px 32px;
+  }
+}
+
+.featuredBackground {
+  background: var(--color-ivory);
+}
+
+.sectionContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .productsGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .productsGrid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+}
+
+.viewAllContainer {
+  text-align: center;
+  margin-top: 48px;
+}
+
+/* ═══ BRAND STORY SECTION ═══ */
+.brandStorySection {
+  padding: 64px 20px;
+  background: var(--color-cream);
+}
+
+@media (min-width: 768px) {
+  .brandStorySection {
+    padding: 100px 32px;
+  }
+}
+
+.brandStoryGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .brandStoryGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+  }
+}
+
+.brandStoryContent p:first-of-type {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold-dark);
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.brandStoryHeading {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--color-midnight);
+  margin-top: 0;
+}
+
+@media (min-width: 640px) {
+  .brandStoryHeading {
+    font-size: 2.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .brandStoryHeading {
+    font-size: 3.5rem;
+  }
+}
+
+.brandStoryHeadingAccent {
+  font-style: italic;
+  color: var(--color-gold-dark);
+}
+
+.brandStoryParagraph {
+  margin-top: 32px;
+  color: var(--color-gray-600);
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.brandStoryLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 40px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-midnight);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  transition: color 300ms ease;
+  text-decoration: none;
+}
+
+.brandStoryLink:hover {
+  color: var(--color-gold-dark);
+}
+
+.brandStoryImage {
+  position: relative;
+}
+
+.brandStoryImageContainer {
+  aspect-ratio: 4 / 5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.brandStoryImageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brandStoryCard {
+  position: absolute;
+  bottom: -24px;
+  left: -24px;
+  background: white;
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  color: var(--color-midnight);
+  padding: 24px 32px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  max-width: 192px;
+}
+
+@media (min-width: 640px) {
+  .brandStoryCard {
+    bottom: -32px;
+    left: -32px;
+    padding: 32px;
+    max-width: 224px;
+  }
+}
+
+.brandStoryCardNumber {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  color: var(--color-gold);
+  letter-spacing: 0.02em;
+}
+
+.brandStoryCardLabel {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+  margin-top: 8px;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+
+/* ═══ COLLECTIONS SECTION ═══ */
+.collectionsSection {
+  padding: 64px 20px;
+  background: white;
+}
+
+@media (min-width: 768px) {
+  .collectionsSection {
+    padding: 100px 32px;
+  }
+}
+
+.collectionsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .collectionsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .collectionsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.collectionsGridSecondary {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+@media (min-width: 768px) {
+  .collectionsGridSecondary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.collectionCard {
+  position: relative;
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  text-decoration: none;
+  color: inherit;
+}
+
+.collectionCardWide {
+  aspect-ratio: 16 / 9;
+}
+
+.collectionCardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+
+.collectionCard:hover .collectionCardImage {
+  transform: scale(1.1);
+}
+
+.collectionCardOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--color-midnight), rgba(10, 10, 10, 0.3), transparent);
+}
+
+.collectionCardContent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 32px;
+}
+
+@media (min-width: 640px) {
+  .collectionCardContent {
+    padding: 32px;
+  }
+}
+
+.collectionCardTagline {
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 8px;
+}
+
+.collectionCardTitle {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: white;
+  transition: color 300ms ease;
+}
+
+.collectionCard:hover .collectionCardTitle {
+  color: var(--color-gold);
+}
+
+.collectionCardDescription {
+  font-size: 0.875rem;
+  color: var(--color-gray-400);
+  margin-top: 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.collectionCardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+/* ═══ FEATURES SECTION ═══ */
+.featuresSection {
+  padding: 64px 20px;
+  background: white;
+}
+
+@media (min-width: 768px) {
+  .featuresSection {
+    padding: 100px 32px;
+  }
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 640px) {
+  .featuresGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .featuresGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.featureCard {
+  text-align: center;
+}
+
+.featureIcon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 500ms ease;
+  color: var(--color-gold);
+  font-size: 24px;
+}
+
+.featureCard:hover .featureIcon {
+  border-color: rgba(201, 168, 76, 0.6);
+  box-shadow: 0 0 20px rgba(201, 168, 76, 0.2);
+}
+
+.featureTitle {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  color: var(--color-midnight);
+  margin-bottom: 8px;
+}
+
+.featureDescription {
+  font-size: 0.875rem;
+  color: var(--color-gray-600);
+  line-height: 1.7;
+}
+
+/* ═══ CTA SECTION ═══ */
+.ctaSection {
+  position: relative;
+  padding: 128px 20px;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .ctaSection {
+    padding: 160px 32px;
+  }
+}
+
+.ctaBackground {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.ctaOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.85);
+}
+
+.ctaContent {
+  position: relative;
+  z-index: 10;
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ctaSubtitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 16px;
+}
+
+.ctaTitle {
+  font-family: var(--font-heading);
+  font-size: 1.875rem;
+  color: white;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .ctaTitle {
+    font-size: 2.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .ctaTitle {
+    font-size: 3.75rem;
+  }
+}
+
+.ctaTitleAccent {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.ctaDescription {
+  margin-top: 24px;
+  color: var(--color-gray-400);
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaButton {
+  margin-top: 40px;
+  display: inline-flex;
+}

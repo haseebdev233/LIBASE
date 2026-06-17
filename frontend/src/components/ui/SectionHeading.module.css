@@ -1,0 +1,115 @@
+/* ═══════════════════════════════════════════
+   SectionHeading Component — Modular Styles
+   ═══════════════════════════════════════════ */
+
+.container {
+  margin-bottom: 48px;
+}
+
+@media (min-width: 640px) {
+  .container {
+    margin-bottom: 64px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    margin-bottom: 80px;
+  }
+}
+
+.containerCenter {
+  text-align: center;
+}
+
+.containerLeft {
+  text-align: left;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+/* Title */
+.title {
+  font-family: var(--font-heading);
+  font-size: 1.875rem;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+@media (min-width: 640px) {
+  .title {
+    font-size: 2.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 3.75rem;
+  }
+}
+
+.titleLight {
+  color: var(--color-midnight);
+}
+
+.titleDark {
+  color: white;
+}
+
+/* Description */
+.description {
+  margin-top: 24px;
+  font-size: 1rem;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 768px) {
+  .description {
+    font-size: 1.125rem;
+  }
+}
+
+.descriptionLight {
+  color: var(--color-gray-600);
+}
+
+.descriptionDark {
+  color: var(--color-gray-400);
+}
+
+.descriptionCentered {
+  max-width: 896px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Accent Line */
+.accentLineContainer {
+  margin-top: 32px;
+}
+
+.accentLineCentered {
+  display: flex;
+  justify-content: center;
+}
+
+.accentLine {
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--color-gold), transparent);
+}

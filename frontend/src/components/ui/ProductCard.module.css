@@ -1,0 +1,203 @@
+/* ═══════════════════════════════════════════
+   ProductCard Component — Modular Styles
+   ═══════════════════════════════════════════ */
+
+.cardLink {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.cardImageContainer {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--color-gray-100);
+  aspect-ratio: 3 / 4;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 500ms ease;
+}
+
+.cardImageContainer:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+
+.cardImageContainer:hover .cardImage {
+  transform: scale(1.1);
+}
+
+/* Overlay gradient on hover */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  opacity: 0;
+  transition: opacity 500ms ease;
+}
+
+.cardImageContainer:hover .overlay {
+  opacity: 1;
+}
+
+/* Badge */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 12px;
+  background: var(--color-gold);
+  color: var(--color-midnight);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+
+/* Wishlist Button */
+.wishlistButton {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  transition: all 300ms ease;
+}
+
+.cardImageContainer:hover .wishlistButton {
+  opacity: 1;
+}
+
+.wishlistButton:hover {
+  background: rgba(201, 168, 76, 0.2);
+}
+
+.wishlistIcon {
+  font-size: 16px;
+  color: white;
+  transition: all 300ms ease;
+}
+
+.wishlistIcon.wishlisted {
+  fill: var(--color-gold);
+  color: var(--color-gold);
+}
+
+/* Quick Add Button */
+.quickAddButton {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--color-midnight);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  transition: all 500ms ease;
+  transform: translateY(8px);
+}
+
+.cardImageContainer:hover .quickAddButton {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.quickAddButton:hover {
+  background: var(--color-gold);
+  color: var(--color-midnight);
+}
+
+/* Product Info */
+.productInfo {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ratingContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star {
+  font-size: 12px;
+}
+
+.starFilled {
+  fill: var(--color-gold);
+  color: var(--color-gold);
+}
+
+.starEmpty {
+  color: var(--color-gray-300);
+}
+
+.reviewCount {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+  margin-left: 4px;
+}
+
+.productName {
+  font-size: 0.875rem;
+  color: var(--color-midnight);
+  font-weight: 500;
+  transition: color 300ms ease;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardLink:hover .productName {
+  color: var(--color-gold);
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price {
+  font-size: 0.875rem;
+  color: var(--color-gold);
+  font-weight: 600;
+}
+
+.originalPrice {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+  text-decoration: line-through;
+}
