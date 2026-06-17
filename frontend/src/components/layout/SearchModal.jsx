@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, X, ArrowRight } from 'lucide-react';
 import axios from 'axios';
+import sampleProducts from '../../data/products';
 import useUIStore from '../../store/uiStore';
 import styles from './SearchModal.module.css';
 
@@ -21,7 +22,10 @@ export default function SearchModal() {
       if (allProducts.length === 0) {
         axios.get('/api/products?limit=100').then(res => {
           setAllProducts(res.data.products || []);
-        }).catch(err => console.error('Search init err', err));
+        }).catch(err => {
+          console.error('Search init err', err);
+          setAllProducts(sampleProducts);
+        });
       }
     }
     // eslint-disable-next-line react-hooks/set-state-in-effect

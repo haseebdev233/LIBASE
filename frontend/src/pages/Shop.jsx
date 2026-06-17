@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { SlidersHorizontal, ChevronDown, Grid3X3, LayoutGrid } from 'lucide-react';
 import axios from 'axios';
+import sampleProducts from '../data/products';
 import ProductCard from '../components/ui/ProductCard';
 import styles from './Shop.module.css';
 
@@ -36,6 +37,7 @@ export default function Shop() {
         setProducts(data.products || []);
       } catch (err) {
         console.error('Failed to fetch products', err);
+        setProducts(sampleProducts);
       } finally {
         setLoading(false);
       }
