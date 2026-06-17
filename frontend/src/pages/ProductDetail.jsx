@@ -23,6 +23,7 @@ export default function ProductDetail() {
   const [showBargain, setShowBargain] = useState(false);
   const [offerPrice, setOfferPrice] = useState('');
   const [bargainStatus, setBargainStatus] = useState(null);
+  const [counterPrice, setCounterPrice] = useState(null);
   const [showSizeRec, setShowSizeRec] = useState(false);
   const [height, setHeight] = useState('');
   const [weight, setWeight] = useState('');
@@ -75,8 +76,6 @@ export default function ProductDetail() {
     addToast(`${product.name} added to bag`, 'success');
     openCart();
   };
-
-  const [counterPrice, setCounterPrice] = useState(null);
 
   const handleBargain = async () => {
     const offer = parseInt(offerPrice);
